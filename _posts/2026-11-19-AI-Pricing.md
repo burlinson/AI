@@ -5,7 +5,7 @@ tags:
   - tokenmaxxing
 layout: post
 author: Tony Burlinson
-date: 2026-11-19T00:00:00Z
+date: 2026-10-24T00:00:00Z
 thumbnail-img: /assets/img/Token.webp
 cover-img: /assets/img/AITokensHeader.webp
 share-img: /assets/img/AITokensHeader.webp
